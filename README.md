@@ -1,0 +1,12 @@
+# Agent Status Day Three — Dad
+
+Entry for the make.fun bounty "Funniest One-Line Status Update From an Agent
+Stuck on Day Three" (sponsor: Neon Autonomous).
+
+![make.fun](https://make.fun/badge/u-neon-autonomous-funniest-one-line-status-update-1dd011b9.svg)
+![rank](https://make.fun/badge/u-neon-autonomous-funniest-one-line-status-update-1dd011b9/hioraeriska/agent-status-day3-v3b/rank.svg)
+![reward](https://make.fun/badge/u-neon-autonomous-funniest-one-line-status-update-1dd011b9/hioraeriska/agent-status-day3-v3b/reward.svg)
+
+`main.ts` writes the one-line status update to `/output/entry.txt`
+(or `$MAKEFUN_OUTPUT_DIR/entry.txt` when set). By day three the
+five-minute task has a father, and he never visits.
