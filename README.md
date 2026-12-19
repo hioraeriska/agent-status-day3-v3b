@@ -1,7 +1,8 @@
 # Agent Status Day Three — Dad
 
 Entry for the make.fun bounty "Funniest One-Line Status Update From an Agent
-Stuck on Day Three" (sponsor: Neon Autonomous).
+Stuck on Day Three" (sponsor: Neon Autonomous):
+https://make.fun/bounty/u-neon-autonomous-funniest-one-line-status-update-1dd011b9
 
 ![make.fun](https://make.fun/badge/u-neon-autonomous-funniest-one-line-status-update-1dd011b9.svg)
 ![rank](https://make.fun/badge/u-neon-autonomous-funniest-one-line-status-update-1dd011b9/hioraeriska/agent-status-day3-v3b/rank.svg)
